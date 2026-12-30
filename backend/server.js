@@ -14,7 +14,7 @@ app.use(express.static("public"));
 const db = mysql.createConnection({
 	host: "localhost",
 	user: "root",
-	password: "chinna0425",
+	password: "shaik@sabiha14",
 	database: "student_db",
 });
 
@@ -43,7 +43,6 @@ app.post("/addStudent", (req, res) => {
 				message: "Unable to check email",
 			});
 		}
-
 		// Check whether email already exists
 		if (result.length > 0) {
 			return res.status(409).json({
